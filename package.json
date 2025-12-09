@@ -1,11 +1,10 @@
 {
-  "name": "Human Loop MCP Server",
+  "name": "@iflow-mcp/human-loop-mcp-server",
   "version": "0.1.0",
   "description": "A server for coordinating human-in-the-loop operations with AI agents",
-  "private": true,
   "type": "module",
   "bin": {
-    "Human Loop MCP Server": "./build/index.js"
+    "human-loop-mcp-server": "./build/index.js"
   },
   "files": [
     "build"
